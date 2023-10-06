@@ -19,3 +19,6 @@
     OpenPBS Workload Manager
   </p>
 </div>
+
+
+O software OpenPBS otimiza o agendamento de tarefas e o gerenciamento de cargas de trabalho em ambientes de computação de alto desempenho (HPC) - clusters, nuvens e supercomputadores - melhorando a eficiência do sistema e a produtividade das pessoas. Criado por pessoas de HPC para pessoas de HPC, o OpenPBS é rápido, dimensionável, seguro e resiliente, e oferece suporte a todas as infraestruturas, middlewares e aplicativos modernos.
