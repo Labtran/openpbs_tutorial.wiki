@@ -1,0 +1,1 @@
+<p align="center"><a target="_blank" href="http://www.labtran.iprj.uerj.br/">Labtran</a> | DevOps - <a target="_blank" href="https://ptarcode.github.io/"> Paulo de Tarço </a></p>
