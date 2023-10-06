@@ -1,4 +1,3 @@
-Welcome to the openpbs_tutorial wiki!
 Escreva PBS Job Scripts
 =====================================================================
 
